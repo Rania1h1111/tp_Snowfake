@@ -28,7 +28,7 @@ jobs:
         working-directory: mlops-churn
     steps:
       - uses: actions/checkout@v4
-      - uses: snowflakedb/snowflake-cli-action@v1
+      - uses: snowflakedb/snowflake-cli-action@v2
       - run: snow sql -x -f sql/pipeline.sql
         env:
           SNOWFLAKE_ACCOUNT: ${{ secrets.SNOWFLAKE_ACCOUNT }}
